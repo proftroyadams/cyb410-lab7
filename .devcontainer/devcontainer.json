@@ -1,0 +1,4 @@
+{
+  "name": "CYB 410 Lab 7",
+  "build": { "dockerfile": "Dockerfile" }
+}
