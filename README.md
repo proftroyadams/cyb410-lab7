@@ -39,7 +39,7 @@ The requirement then looks like this, on one line: `idna==VERSION --hash=sha256:
 2. On the same branch, push one change that should be stopped, such as the old version of `idna` or the old line in `sites.py`. The run should fail. (4 points)
 3. Undo that change and push again. The run should pass. Then merge. (3 points)
 
-For each of the three runs, put its link in `WRITEUP.md` and add a screenshot. For the failed run, copy the line of the log that says why.
+For each of the three runs, add a screenshot. Links to the runs are optional. For the failed run, copy the line of the log that says why.
 
 ## Part 4: explain (10 points)
 In `WRITEUP.md`, in your own words (about 200 words):
@@ -49,4 +49,4 @@ In `WRITEUP.md`, in your own words (about 200 words):
 3. Your check failed, but could someone still merge? Say what must change in the repository settings to make the check a gate. (2 points)
 
 ## Submit in Canvas
-A zip of `checks.yml`, `sites.py`, `test_sites.py`, `requirements.txt`, your three screenshots and `WRITEUP.md`. Put the link to your repository in `WRITEUP.md`. If you used generative AI, name the tool and say how you used it. You must be able to explain everything you submit.
+A zip of `checks.yml`, `sites.py`, `test_sites.py`, `requirements.txt`, your three screenshots and `WRITEUP.md`. The zip is what gets graded; a link to your repository is optional. If you used generative AI, name the tool and say how you used it. You must be able to explain everything you submit.
