@@ -7,9 +7,9 @@ This is a short lab. Plan on no more than three hours, including reading.
 A pipeline runs checks on every change, so nobody has to remember them. It also runs with access to the project, so a careless pipeline is itself a target. This small project keeps a list of web sites. Its one workflow, `.github/workflows/checks.yml`, checks very little and trusts too much. You will repair it, add checks, and show that they stop a bad change. Lectures 13 and 14 cover everything you need. Work only in your own copy.
 
 ## Setup
-1. Create your own copy from the template repository. Set Visibility to Private, because GitHub starts with Public. Open your copy in Codespaces.
+1. Create your own copy from the template repository. Set Visibility to Private, because GitHub starts with Public. Open your copy in Codespaces. The first start takes a few minutes. If asked whether you trust the folder, choose Trust Folder & Continue.
 2. Run `make install`, then `make test`. All four tests pass.
-3. Run `make scan` and `make audit`. Each one reports a problem that the pipeline never looks for.
+3. Run `make scan` and `make audit`. Each one reports a problem that the pipeline never looks for. Both end with `Error 1`. That is normal here.
 4. Make a branch for your work: `git switch -c harden`.
 
 ## Part 1: harden the workflow (16 points)
